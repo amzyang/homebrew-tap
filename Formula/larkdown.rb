@@ -5,15 +5,15 @@
 class Larkdown < Formula
   desc "飞书文档与 Markdown 双向转换 CLI（下载/上传/增量更新）"
   homepage "https://github.com/amzyang/larkdown"
-  version "3.26.10"
+  version "3.26.11"
   license "MIT"
 
   depends_on "imagemagick"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amzyang/larkdown/releases/download/v3.26.10/larkdown_3.26.10_darwin_amd64.tar.gz"
-      sha256 "a6d7487320b42c560a85161c0b0ab7cd21936238dead50d7ddb6648d02a30a64"
+      url "https://github.com/amzyang/larkdown/releases/download/v3.26.11/larkdown_3.26.11_darwin_amd64.tar.gz"
+      sha256 "235a826085ab7143335bf5ca9f337dde65ffbd8c23e79ecda1a31f00c6ae8f0c"
 
       define_method(:install) do
         bin.install "larkdown"
@@ -21,8 +21,8 @@ class Larkdown < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amzyang/larkdown/releases/download/v3.26.10/larkdown_3.26.10_darwin_arm64.tar.gz"
-      sha256 "55cf613983adb34055993f56556824bdfe40851bb19a0abefcd82a3e71d21cdc"
+      url "https://github.com/amzyang/larkdown/releases/download/v3.26.11/larkdown_3.26.11_darwin_arm64.tar.gz"
+      sha256 "6454283600d2892090110829b69be575ad2c5e1c23073e60d82ac0ca2b3ea294"
 
       define_method(:install) do
         bin.install "larkdown"
@@ -33,16 +33,16 @@ class Larkdown < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/larkdown/releases/download/v3.26.10/larkdown_3.26.10_linux_amd64.tar.gz"
-      sha256 "7a3e535982b0f53f40dd37f05bcb8242be5d7c5a4cf6674239a1ea92cdeb8544"
+      url "https://github.com/amzyang/larkdown/releases/download/v3.26.11/larkdown_3.26.11_linux_amd64.tar.gz"
+      sha256 "700070cf5b6ba23b6251a66c58251d73f0679e4cb2920c902b10d22a139eeebb"
       define_method(:install) do
         bin.install "larkdown"
         generate_completions_from_executable(bin/"larkdown", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/larkdown/releases/download/v3.26.10/larkdown_3.26.10_linux_arm64.tar.gz"
-      sha256 "0ddc01e4b0d56c4115ec6012fb485062b0b26a0b6d8566ff7c0e9d1d0eb4b62e"
+      url "https://github.com/amzyang/larkdown/releases/download/v3.26.11/larkdown_3.26.11_linux_arm64.tar.gz"
+      sha256 "c91e7c9571a8e44c2629ce962462a97931458cf5cb7aaeec21b2c9849e58dbc1"
       define_method(:install) do
         bin.install "larkdown"
         generate_completions_from_executable(bin/"larkdown", "completion")
