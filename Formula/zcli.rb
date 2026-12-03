@@ -6,13 +6,13 @@ require_relative "../lib/custom_download_strategy"
 class Zcli < Formula
   desc "轻舟研发效能平台 TUI/CLI"
   homepage "https://github.com/amzyang/zcli"
-  version "0.1.193"
+  version "0.1.194"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amzyang/zcli/releases/download/v0.1.193/zcli_0.1.193_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "39b0847c85d8ff537f35ae13d1284c1781f3bb6b268efaecc34c0b651fccd454"
+      url "https://github.com/amzyang/zcli/releases/download/v0.1.194/zcli_0.1.194_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "bb74042aa0a4f821ee5340ee6c986578a291c93aa2fb1ecf628d695d785a5a43"
 
       define_method(:install) do
         bin.install "zcli"
@@ -20,8 +20,8 @@ class Zcli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amzyang/zcli/releases/download/v0.1.193/zcli_0.1.193_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "a42a96e3992237803b7366b9394eaa5474cc3f2e7cc3a0753389edbe43cd54c1"
+      url "https://github.com/amzyang/zcli/releases/download/v0.1.194/zcli_0.1.194_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "08d11c6607c87834897ae1e09b4fdaa504a1913fa11c6c87bb23d31fdcf374e5"
 
       define_method(:install) do
         bin.install "zcli"
@@ -32,16 +32,16 @@ class Zcli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/zcli/releases/download/v0.1.193/zcli_0.1.193_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "25f6b7c9a75c48757ce4df539ff6018d877a5218f7502d393a9e33625cf1fba6"
+      url "https://github.com/amzyang/zcli/releases/download/v0.1.194/zcli_0.1.194_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "04aa42f223f782f4f08fbd747d765dd483ab0ae71d20e8aeac36740e7b1f7c5c"
       define_method(:install) do
         bin.install "zcli"
         generate_completions_from_executable(bin/"zcli", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/zcli/releases/download/v0.1.193/zcli_0.1.193_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "63fd71623c0c560cecf44ee28de502324057a1f766cc85b7d56190bbbef5a70b"
+      url "https://github.com/amzyang/zcli/releases/download/v0.1.194/zcli_0.1.194_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "da1c9cb0bb7f1c27d73d0545c8a29f360f1fe8ed2b1d60236d21252132a0bfda"
       define_method(:install) do
         bin.install "zcli"
         generate_completions_from_executable(bin/"zcli", "completion")
