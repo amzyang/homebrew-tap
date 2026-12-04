@@ -5,12 +5,12 @@
 class Room < Formula
   desc "Meeting room booking automation CLI for Feishu (Lark)"
   homepage "https://github.com/amzyang/room"
-  version "0.6.6"
+  version "0.6.7"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amzyang/room/releases/download/v0.6.6/room_0.6.6_darwin_amd64.tar.gz"
-      sha256 "eaf3dba5f3ab53e38e8d5cb4aeb87446fdcaf5f0c32b45a8c7645034150ec0d0"
+      url "https://github.com/amzyang/room/releases/download/v0.6.7/room_0.6.7_darwin_amd64.tar.gz"
+      sha256 "e5a214c73ab7c381310593f6ed0db8a835ea09e5afebf729d6cbd2edc546caf9"
 
       define_method(:install) do
         bin.install "room"
@@ -18,8 +18,8 @@ class Room < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amzyang/room/releases/download/v0.6.6/room_0.6.6_darwin_arm64.tar.gz"
-      sha256 "cf88322b7a9d0c3d6e9f8becb8db7ab4970bf728101370705c856c5768ca6a76"
+      url "https://github.com/amzyang/room/releases/download/v0.6.7/room_0.6.7_darwin_arm64.tar.gz"
+      sha256 "442ed70f84936fd34b66b7213b8810b2753d8ae35f69c792c4049b268667bffe"
 
       define_method(:install) do
         bin.install "room"
@@ -30,16 +30,16 @@ class Room < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/room/releases/download/v0.6.6/room_0.6.6_linux_amd64.tar.gz"
-      sha256 "cb246c4744738a477d26971044934f51cbcb51056988bb5e41be57a323cf185f"
+      url "https://github.com/amzyang/room/releases/download/v0.6.7/room_0.6.7_linux_amd64.tar.gz"
+      sha256 "e30a63c6d022bbda046ec02f4c2d1aaa8499f27626888997a14f202127d1b053"
       define_method(:install) do
         bin.install "room"
         generate_completions_from_executable(bin/"room", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/room/releases/download/v0.6.6/room_0.6.6_linux_arm64.tar.gz"
-      sha256 "f971a24522c8478e51be809dce55d07e5622e43e052adff5c606f969fe7123a3"
+      url "https://github.com/amzyang/room/releases/download/v0.6.7/room_0.6.7_linux_arm64.tar.gz"
+      sha256 "4c9837f09693db3d144a9e9ca8f8ec47c4f9a97d6a3facbdbd1673a7d2872cdd"
       define_method(:install) do
         bin.install "room"
         generate_completions_from_executable(bin/"room", "completion")
