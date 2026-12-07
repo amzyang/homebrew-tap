@@ -6,9 +6,9 @@ class Iredis < Formula
 
   desc "Terminal client for Redis with auto-completion and syntax highlighting"
   homepage "https://github.com/amzyang/iredis"
-  url "https://github.com/amzyang/iredis/archive/refs/tags/v2.4.19.tar.gz"
-  version "2.4.19"
-  sha256 "b5e2e294d5ff6b0abd5b100ded33df009f9df53f5b10252812eaa9159851bdcc"
+  url "https://github.com/amzyang/iredis/archive/refs/tags/v2.4.20.tar.gz"
+  version "2.4.20"
+  sha256 "b2c001e7a5a25569a065d47f65ccee033002823bd0757e43ff5325cfe1f317a8"
   license "BSD-3-Clause"
 
   depends_on "python@3.14"
