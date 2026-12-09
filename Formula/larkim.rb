@@ -5,13 +5,13 @@
 class Larkim < Formula
   desc "Feishu/Lark IM synced to local SQLite: TUI and CLI"
   homepage "https://github.com/amzyang/larkim"
-  version "0.24.1"
+  version "0.24.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amzyang/larkim/releases/download/v0.24.1/larkim_0.24.1_darwin_amd64.tar.gz"
-      sha256 "d526d02665f55010b574e3a4a793e07b93dede6a22c938dd576df6bc51ed172b"
+      url "https://github.com/amzyang/larkim/releases/download/v0.24.2/larkim_0.24.2_darwin_amd64.tar.gz"
+      sha256 "408a7b17cfc96475b90fb7559b7fbf2dd1e6c4b5b462490b2f904dcd677c462f"
 
       define_method(:install) do
         bin.install "larkim"
@@ -19,8 +19,8 @@ class Larkim < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amzyang/larkim/releases/download/v0.24.1/larkim_0.24.1_darwin_arm64.tar.gz"
-      sha256 "5adba9231cb6a790695a8f010856b791eff90e3b8311bd2c9fbc129551ec4c98"
+      url "https://github.com/amzyang/larkim/releases/download/v0.24.2/larkim_0.24.2_darwin_arm64.tar.gz"
+      sha256 "6be0cb922b373e24be28312aee860a205b078b0c88c1a364ba177e07f0f5da8e"
 
       define_method(:install) do
         bin.install "larkim"
@@ -31,16 +31,16 @@ class Larkim < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/larkim/releases/download/v0.24.1/larkim_0.24.1_linux_amd64.tar.gz"
-      sha256 "f7eed1eb0118cba0b54ae27edaab383d1304374cffa4dc14acd64ed3ba6a0e51"
+      url "https://github.com/amzyang/larkim/releases/download/v0.24.2/larkim_0.24.2_linux_amd64.tar.gz"
+      sha256 "d1affcb8f926c7caf786c97704cb2bf410d05bafc997c820d4c477beb1e47d1d"
       define_method(:install) do
         bin.install "larkim"
         generate_completions_from_executable(bin/"larkim", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/larkim/releases/download/v0.24.1/larkim_0.24.1_linux_arm64.tar.gz"
-      sha256 "71f63ee97955566778128b64a15ae5d7f7f1b4b7a04e540cd3d1ed1d90c2c132"
+      url "https://github.com/amzyang/larkim/releases/download/v0.24.2/larkim_0.24.2_linux_arm64.tar.gz"
+      sha256 "d9883825c54e427f5ef5f8f80e38480591b0ea8ab3566148b30f312dbfd1e27a"
       define_method(:install) do
         bin.install "larkim"
         generate_completions_from_executable(bin/"larkim", "completion")
