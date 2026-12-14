@@ -5,13 +5,13 @@
 class K9s < Formula
   desc "Kubernetes CLI To Manage Your Clusters In Style! (amzyang fork)"
   homepage "https://github.com/amzyang/k9s"
-  version "0.51.0-amz.1"
+  version "0.60.0-amz.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/amzyang/k9s/releases/download/v0.51.0-amz.1/k9s_0.51.0-amz.1_darwin_amd64.tar.gz"
-      sha256 "704532a6b5d8c6d1add066a64fb135aacb8407f863469c3cb09df7dedfb4da1c"
+      url "https://github.com/amzyang/k9s/releases/download/v0.60.0-amz.1/k9s_0.60.0-amz.1_darwin_amd64.tar.gz"
+      sha256 "c70c6f93c876caeb898d1e1ebc7eb75c2e06a09335a125a3a15381092654eca6"
 
       define_method(:install) do
         bin.install "k9s"
@@ -19,8 +19,8 @@ class K9s < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/amzyang/k9s/releases/download/v0.51.0-amz.1/k9s_0.51.0-amz.1_darwin_arm64.tar.gz"
-      sha256 "4bab625e8c6712882cc78617c4a38fd14cb7bfa3d038284bb684b983bbc02bc0"
+      url "https://github.com/amzyang/k9s/releases/download/v0.60.0-amz.1/k9s_0.60.0-amz.1_darwin_arm64.tar.gz"
+      sha256 "da0280e176db9959f70642292cb47f1007f66d3627f7b32a185b0c9f6f37ae9b"
 
       define_method(:install) do
         bin.install "k9s"
@@ -31,16 +31,16 @@ class K9s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/k9s/releases/download/v0.51.0-amz.1/k9s_0.51.0-amz.1_linux_amd64.tar.gz"
-      sha256 "ef00e11a50b7d37950f546fdc729e0172eacfa1c0b5423c48d9e5a1728e4a870"
+      url "https://github.com/amzyang/k9s/releases/download/v0.60.0-amz.1/k9s_0.60.0-amz.1_linux_amd64.tar.gz"
+      sha256 "8a6a82de57c8a9cc537d5203ab493ea995a871c399aa6c1c9582968d41d511e8"
       define_method(:install) do
         bin.install "k9s"
         generate_completions_from_executable(bin/"k9s", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/amzyang/k9s/releases/download/v0.51.0-amz.1/k9s_0.51.0-amz.1_linux_arm64.tar.gz"
-      sha256 "9accb372d8adc78a4ca790f1b89680fc66304ba82ca561559afeca60fdd4417a"
+      url "https://github.com/amzyang/k9s/releases/download/v0.60.0-amz.1/k9s_0.60.0-amz.1_linux_arm64.tar.gz"
+      sha256 "c6d8e8ef183faf3945c6e62b4723c4f3711c838c5b545f6cc8f71a44928078b8"
       define_method(:install) do
         bin.install "k9s"
         generate_completions_from_executable(bin/"k9s", "completion")
